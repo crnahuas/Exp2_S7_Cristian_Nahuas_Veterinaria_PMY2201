@@ -1,0 +1,57 @@
+VALIDACIÓN DE LA APLICACIÓN
+
+43 pruebas aprobadas, 0 fallos y 0 errores:
+- datos: 12 pruebas del modelo y repositorios.
+- utilidades: 6 pruebas.
+- interfaz: 13 pruebas de presentación e integración con los repositorios.
+- Android: 12 pruebas de integración con las vistas Compose.
+
+Entorno Android: AVD Semana6_Compacto_API35, Android 15, API 35.
+El nombre del emulador identifica el dispositivo virtual reutilizado.
+El proyecto y la versión probados corresponden a la carpeta de semana 7.
+
+Comandos ejecutados (cada comando en una sola línea):
+./gradlew :app:assembleDebug :datos:test :utilidades:test :interfaz:testDebugUnitTest :app:lintDebug :interfaz:lintDebug :app:connectedDebugAndroidTest
+./gradlew :app:connectedDebugAndroidTest :app:lintDebug :interfaz:lintDebug
+
+La ejecución final de Android terminó con BUILD SUCCESSFUL en 2 min 39 s.
+Log: resultados/validacion_catalogo_emulador.txt.
+Resultados JUnit: resultados/*TEST-*.xml.
+La ejecución anterior reveló una prueba que suponía visible el botón al final
+del catálogo corto. Se adaptó para desplazar la lista hasta el botón y se
+repitieron las 12 pruebas de Android, todas aprobadas.
+
+LINT
+app: 0 errores, 6 advertencias.
+interfaz: 0 errores, 4 advertencias.
+Las advertencias se refieren a versiones de dependencias y a configuración
+opcional de extracción de datos; no impiden compilar ni ejecutar la aplicación.
+
+CATÁLOGO Y BÚSQUEDA
+15 servicios, identificadores únicos, precios y descripciones de demostración.
+- «consulta»: 4 resultados.
+- «laboratorio»: 2 resultados por descripción.
+- «imagenes»: 2 resultados sin necesidad de escribir la tilde.
+- «ecografia»: Ecografía abdominal.
+- Sin coincidencias: 0 resultados y mensaje informativo.
+- Búsqueda vacía: recupera los 15 servicios.
+- Selección de servicios nuevos: cotización y registro del pedido correctos.
+- Búsqueda y formularios conservados al recrear la Activity.
+
+Se verifican además registros, errores de validación, duplicados, relaciones,
+transiciones de atención, resumen reactivo, carga, reintento, cancelación,
+calendario, menús, animaciones y progreso.
+
+EVIDENCIAS
+35 capturas en capturas/: vistas en ejecución y estructura MVVM.
+Las nuevas capturas muestran búsqueda múltiple, por descripción, sin tilde,
+limpieza del filtro y selección de un servicio agregado.
+
+DOCUMENTACIÓN
+README.md describe uso, catálogo, funcionamiento, arquitectura y pruebas.
+No contiene referencias a la pauta, instrucciones académicas ni criterios.
+
+ALCANCE
+Los registros permanecen en memoria durante la sesión y los cambios de
+configuración. Se reinician tras cerrar el proceso o abrir otra sesión.
+Compresión y envío a cargo del usuario; no se generó ni actualizó un ZIP.

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cl.duoc.veterinaria.ui.FechaSelectorTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-07T20:41:54.955Z" hostname="Mac-mini-de-cristian.local" time="0.061">
+  <properties/>
+  <testcase name="calendarioConservaElDiaEnChileInclusoEnCambiosDeHorario" classname="cl.duoc.veterinaria.ui.FechaSelectorTest" time="0.061"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

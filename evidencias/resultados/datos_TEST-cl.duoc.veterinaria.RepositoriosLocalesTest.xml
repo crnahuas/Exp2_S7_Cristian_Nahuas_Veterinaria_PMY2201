@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cl.duoc.veterinaria.RepositoriosLocalesTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-12-07T20:41:42.258Z" hostname="Mac-mini-de-cristian.local" time="0.231">
+  <properties/>
+  <testcase name="busqueda encuentra grupos descripciones y nombres sin tildes()" classname="cl.duoc.veterinaria.RepositoriosLocalesTest" time="0.169"/>
+  <testcase name="catalogo carga sin crear registros()" classname="cl.duoc.veterinaria.RepositoriosLocalesTest" time="0.004"/>
+  <testcase name="dueños repetidos no cambian conteo ni ultimo cliente()" classname="cl.duoc.veterinaria.RepositoriosLocalesTest" time="0.008"/>
+  <testcase name="producto rechaza precios negativos y decimales no monetarios()" classname="cl.duoc.veterinaria.RepositoriosLocalesTest" time="0.007"/>
+  <testcase name="nuevos servicios se cotizan y se guardan en el pedido()" classname="cl.duoc.veterinaria.RepositoriosLocalesTest" time="0.011"/>
+  <testcase name="cotizacion es independiente y no produce consultas()" classname="cl.duoc.veterinaria.RepositoriosLocalesTest" time="0.001"/>
+  <testcase name="atencion avanza hasta finalizada sin duplicar consultas()" classname="cl.duoc.veterinaria.RepositoriosLocalesTest" time="0.003"/>
+  <testcase name="consulta invalida no incrementa pedidos()" classname="cl.duoc.veterinaria.RepositoriosLocalesTest" time="0.011"/>
+  <testcase name="correo compartido con otros datos no sustituye dueño existente()" classname="cl.duoc.veterinaria.RepositoriosLocalesTest" time="0.002"/>
+  <testcase name="consulta vincula mascota dueño y servicios con costo correcto()" classname="cl.duoc.veterinaria.RepositoriosLocalesTest" time="0.001"/>
+  <testcase name="mascota requiere dueño y edad valida sin dejar registros parciales()" classname="cl.duoc.veterinaria.RepositoriosLocalesTest" time="0.006"/>
+  <testcase name="ficha duplicada no se registra dos veces()" classname="cl.duoc.veterinaria.RepositoriosLocalesTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

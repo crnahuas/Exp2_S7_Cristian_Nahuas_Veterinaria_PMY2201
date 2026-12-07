@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cl.duoc.veterinaria.viewmodel.CargaYRepositoriosFalsosTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-07T20:41:55.021Z" hostname="Mac-mini-de-cristian.local" time="0.129">
+  <properties/>
+  <testcase name="consultaAceptaOtraImplementacionSinCambiarElViewModel" classname="cl.duoc.veterinaria.viewmodel.CargaYRepositoriosFalsosTest" time="0.076"/>
+  <testcase name="resumenConRepositorioFalsoConservaDatosDuranteErrorYSeRecupera" classname="cl.duoc.veterinaria.viewmodel.CargaYRepositoriosFalsosTest" time="0.007"/>
+  <testcase name="catalogoEsperaUnaSolaCargaYPermiteReintentarTrasError" classname="cl.duoc.veterinaria.viewmodel.CargaYRepositoriosFalsosTest" time="0.029"/>
+  <testcase name="unRegistroDuranteActualizacionNoSePierdeAlCompletarResumen" classname="cl.duoc.veterinaria.viewmodel.CargaYRepositoriosFalsosTest" time="0.016"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

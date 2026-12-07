@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="cl.duoc.veterinaria.ClinicaFlujoTest" tests="12" failures="0" errors="0" skipped="0" time="99.013" timestamp="2026-12-07T20:54:00" hostname="localhost">
+  <properties>
+    <property name="device" value="Semana6_Compacto_API35(AVD) - 15" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="nuevosServiciosSeSeleccionanYActualizanElPedidoYElResumen" classname="cl.duoc.veterinaria.ClinicaFlujoTest" time="12.783" />
+  <testcase name="calendarioConfirmaCancelaYConservaElFormularioAlRecrear" classname="cl.duoc.veterinaria.ClinicaFlujoTest" time="11.16" />
+  <testcase name="cargaInicialTerminaConResumenVacio" classname="cl.duoc.veterinaria.ClinicaFlujoTest" time="2.798" />
+  <testcase name="erroresDeMascotaYConsultaSeMuestranJuntoALosCampos" classname="cl.duoc.veterinaria.ClinicaFlujoTest" time="7.888" />
+  <testcase name="cancelarConsultaNoIncrementaElResumen" classname="cl.duoc.veterinaria.ClinicaFlujoTest" time="5.966" />
+  <testcase name="dueñosMascotasYConsultasSeActualizanYConservanAlRotar" classname="cl.duoc.veterinaria.ClinicaFlujoTest" time="27.115" />
+  <testcase name="menuSuperiorNavegaYCierraSinDuplicarPantallas" classname="cl.duoc.veterinaria.ClinicaFlujoTest" time="5.765" />
+  <testcase name="consultaDeServiciosReflejaBusquedaYConservaEstadoAlRecrear" classname="cl.duoc.veterinaria.ClinicaFlujoTest" time="7.213" />
+  <testcase name="transicionConservaLaSalidaHastaTerminarYPresentaElDestino" classname="cl.duoc.veterinaria.ClinicaFlujoTest" time="4.481" />
+  <testcase name="formulariosInvalidosNoRegistranDatos" classname="cl.duoc.veterinaria.ClinicaFlujoTest" time="4.665" />
+  <testcase name="progresoDelResumenSeOcultaYConservaRegistrosAlRecrear" classname="cl.duoc.veterinaria.ClinicaFlujoTest" time="5.278" />
+  <testcase name="indicadoresSeMuestranDuranteLaCargaYDesaparecenAlTerminar" classname="cl.duoc.veterinaria.ProgresoCargaTest" time="2.3" />
+</testsuite>

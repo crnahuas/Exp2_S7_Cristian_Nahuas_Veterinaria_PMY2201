@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cl.duoc.veterinaria.viewmodel.IntegracionMvvmTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-07T20:41:55.153Z" hostname="Mac-mini-de-cristian.local" time="0.128">
+  <properties/>
+  <testcase name="duplicadoNoModificaDatosYElErrorSeLimpiaAlEditar" classname="cl.duoc.veterinaria.viewmodel.IntegracionMvvmTest" time="0.019"/>
+  <testcase name="consultaInvalidaConservaBorradorYNoRegistraPedido" classname="cl.duoc.veterinaria.viewmodel.IntegracionMvvmTest" time="0.082"/>
+  <testcase name="registroActualizaListasYResumenDeOtroViewModel" classname="cl.duoc.veterinaria.viewmodel.IntegracionMvvmTest" time="0.01"/>
+  <testcase name="abrirOtroFormularioDescartaElBorradorAnteriorAlVolver" classname="cl.duoc.veterinaria.viewmodel.IntegracionMvvmTest" time="0.003"/>
+  <testcase name="erroresDeDuenoSeMuestranJuntosYNoAlteranElResumen" classname="cl.duoc.veterinaria.viewmodel.IntegracionMvvmTest" time="0.004"/>
+  <testcase name="rafagaDeRegistrosNoMezclaRelacionesDeDistintasEmisiones" classname="cl.duoc.veterinaria.viewmodel.IntegracionMvvmTest" time="0.003"/>
+  <testcase name="busquedaSinResultadosYLimpiezaNoAlteranElCatalogoCompleto" classname="cl.duoc.veterinaria.viewmodel.IntegracionMvvmTest" time="0.003"/>
+  <testcase name="mascotasInvalidasYDuplicadasNoSeInsertan" classname="cl.duoc.veterinaria.viewmodel.IntegracionMvvmTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
